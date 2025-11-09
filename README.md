@@ -1,2 +1,2 @@
-# authServer
-authServer server do curso Serviços Mobile em Cloud AWS
+# AuthServer
+AuthServer server do curso Serviços Mobile em Cloud AWS
